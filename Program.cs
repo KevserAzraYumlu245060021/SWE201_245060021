@@ -1,4 +1,3 @@
-﻿// See https://aka.ms/new-console-template for more information
 using SWE201_245060021;
 using System;
 
@@ -21,4 +20,5 @@ public class Program
         Console.WriteLine(p2);
     }
 }
+
 
